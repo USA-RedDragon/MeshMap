@@ -5,11 +5,11 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@maplibre/maplibre-gl-style-spec": "26.9.0",
+    "@maplibre/maplibre-gl-style-spec": "26.11.0",
     "alertifyjs": "1.14.0",
     "axios": "1.21.1",
     "bootstrap": "5.3.9",
-    "maplibre-gl": "6.19.0",
+    "maplibre-gl": "6.20.0",
     "pmtiles": "4.5.0",
     "react": "19.3.1",
     "react-bootstrap": "2.10.10",
@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",
-    "@types/react": "19.3.2",
+    "@types/react": "19.3.3",
     "@vitejs/plugin-react": "5.2.0",
     "eslint": "9.39.5",
     "eslint-plugin-react": "7.37.5",
